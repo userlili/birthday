@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  birthday-reminder:
+    build: .
+    image: birthday-reminder:latest
+    container_name: birthday-reminder
+    restart: unless-stopped
+    volumes:
+      # 挂载配置文件，方便修改（请将/path/to/birthdays.txt替换为实际路径）
+      - ./birthdays.txt:/app/birthdays.txt
+    # 如果需要测试模式，可以取消下面的注释并注释掉上面的volumes
+    # command: ["java", "-jar", "/app/birthday-reminder.jar", "--test", "/app/birthdays.txt"]

@@ -1,0 +1,13 @@
+# ===========================================
+# 生日提醒程序配置文件
+# 请将此文件复制为 config.properties 并填写真实信息
+# 注意：config.properties 已加入 .gitignore，不会被提交到版本库
+# ===========================================
+
+# 邮件配置 - 请替换为你的 QQ 邮箱信息
+smtp.host=smtp.qq.com
+smtp.port=465
+from.email=your_email@qq.com
+to.email=your_email@qq.com
+# 授权码：在 QQ 邮箱设置中开启 SMTP 服务后获取
+auth.code=your_auth_code_here
